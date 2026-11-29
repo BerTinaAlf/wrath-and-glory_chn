@@ -13,7 +13,7 @@
 在 Foundry VTT 的「安装模组」中使用以下 Manifest URL：
 
 ```text
-https://raw.githubusercontent.com/BerTinaAlf/wrath-and-glory_chn/main/module.json
+https://github.com/BerTinaAlf/wrath-and-glory_chn/releases/latest/download/module.json
 ```
 
 安装后，在世界中启用本模组，并在 Foundry 的语言设置中选择 `中文`。

@@ -4,7 +4,7 @@
   "description": "本模组为 FVTT 的 Warhammer 40,000: Wrath & Glory 系统提供中文翻译。",
   "version": "7.6.0",
   "url": "https://github.com/BerTinaAlf/wrath-and-glory_chn",
-  "manifest": "https://raw.githubusercontent.com/BerTinaAlf/wrath-and-glory_chn/main/module.json",
+  "manifest": "https://github.com/BerTinaAlf/wrath-and-glory_chn/releases/latest/download/module.json",
   "download": "https://github.com/BerTinaAlf/wrath-and-glory_chn/archive/refs/heads/main.zip",
   "authors": [
     {
